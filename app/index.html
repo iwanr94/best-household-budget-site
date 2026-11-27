@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKita — Anggaran Rumah Tangga</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">Rp</span> DompetKita</div>
+  <p class="tagline">Anggaran rumah tangga Keluarga Santoso, Jakarta — November 2026</p>
+  <nav class="nav" id="nav">
+    <a href="#/" data-route="">Beranda</a>
+    <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+    <a href="#/catatan" data-route="catatan">Catatan</a>
+    <a href="#/laporan" data-route="laporan">Laporan</a>
+    <a href="#/tujuan" data-route="tujuan">Tujuan</a>
+    <a href="#/panduan" data-route="panduan">Panduan</a>
+  </nav>
+</header>
+<main id="view"></main>
+<footer>
+  <p>DompetKita menyimpan data di peramban Anda sendiri (localStorage) — tidak ada data yang dikirim ke mana pun. Angka contoh keluarga: penghasilan Rp12.500.000/bulan.</p>
+  <p><button id="resetBtn" type="button">Kembalikan data contoh</button></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
